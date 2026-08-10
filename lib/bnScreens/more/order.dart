@@ -29,9 +29,8 @@ class Order extends StatelessWidget {
           ),
         ),
 
-      body: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 20),
-        
+      body: SingleChildScrollView(
+        padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [

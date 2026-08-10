@@ -99,10 +99,13 @@ class _HomeState extends State<Home> {
           ),
         ),
 
-        const Divider(thickness: 3,
-            color: Color(0xFF6A90F2),
-        endIndent: 160,
-        indent: 160,),
+        const Center(
+          child: SizedBox(
+            width: 40,
+            child: Divider(thickness: 3,
+              color: Color(0xFF6A90F2),),
+          ),
+        ),
 
         const SizedBox(height: 26,),
 
@@ -150,15 +153,14 @@ class _HomeState extends State<Home> {
 
         const SizedBox(height: 20,),
 
-        SizedBox(
-          height: 460,
-          child: GridView.builder(
-            physics: NeverScrollableScrollPhysics(),
+        GridView.builder(
+            physics: const NeverScrollableScrollPhysics(),
+            shrinkWrap: true,
             itemCount: 4,
             padding: const EdgeInsets.only(
                 top: 10
             ),
-            itemBuilder: (context,num){
+            itemBuilder: (context,index){
               return InkWell(
                 onTap: (){
                   Navigator.pushReplacementNamed(context, 'productDetails_screen');
@@ -203,10 +205,11 @@ class _HomeState extends State<Home> {
               );
             },
             gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                crossAxisCount: 2),
-          ) ,
-        ),
-        SizedBox(height: 20,)
+                crossAxisCount: 2,
+                // keeps the image + name + price stack from overflowing on narrow screens
+                childAspectRatio: 0.72),
+          ),
+        const SizedBox(height: 20,)
 
       ],
     );
