@@ -33,7 +33,7 @@ class Favorite extends StatelessWidget {
         padding: const EdgeInsets.only(
           top: 10
         ),
-        itemBuilder: (context,num){
+        itemBuilder: (context,index){
           return Column(
             children: [
               SizedBox(
@@ -72,7 +72,9 @@ class Favorite extends StatelessWidget {
           );
         },
           gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-              crossAxisCount: 2),
+              crossAxisCount: 2,
+              // 132px image + name + price needs more than a square cell
+              childAspectRatio: 0.68),
      )
     );
   }

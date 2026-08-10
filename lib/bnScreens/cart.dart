@@ -9,8 +9,10 @@ class Cart extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.all(20),
+    return SingleChildScrollView(
+      // bottom pad clears the BottomNavigationBar + gesture inset
+      padding: EdgeInsets.fromLTRB(
+          20, 20, 20, 24 + MediaQuery.of(context).padding.bottom),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -124,7 +126,7 @@ class Cart extends StatelessWidget {
                 },
                 child: const Text("Checkout"),
               style: ElevatedButton.styleFrom(
-                fixedSize: const Size(332, 40),
+                minimumSize: const Size(double.infinity, 40),
                 textStyle: GoogleFonts.quicksand(
                   fontSize: 16,
                   fontWeight: FontWeight.w300
@@ -210,7 +212,7 @@ class Cart extends StatelessWidget {
                 },
                 child: const Text("Cancle Order"),
                 style: ElevatedButton.styleFrom(
-                    fixedSize: const Size(332, 40),
+                    minimumSize: const Size(double.infinity, 40),
                     textStyle: GoogleFonts.quicksand(
                         fontSize: 16,
                         fontWeight: FontWeight.w300,

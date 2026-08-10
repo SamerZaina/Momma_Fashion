@@ -92,10 +92,10 @@ class VerifyScreen extends StatelessWidget {
                animationDuration: const Duration(milliseconds: 300),
 
                onCompleted: (v) {
-                 print("Completed: $v");
+                 debugPrint("Completed: $v");
                },
                onChanged: (value) {
-                 print(' on change $value');
+                 debugPrint(" on change $value");
                },
              ),
            ),

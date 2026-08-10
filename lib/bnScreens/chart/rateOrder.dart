@@ -42,7 +42,7 @@ class Rateorder extends StatelessWidget {
                   size: 22,
                 ),
                 onRatingUpdate: (rating) {
-                  print(rating);
+                  debugPrint("$rating");
                 },
               ),
 
