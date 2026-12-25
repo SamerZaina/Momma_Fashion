@@ -1,22 +1,27 @@
 
 ![Momma Fashion](Images/cover.png)
 
-**Momma Fashion** is a cross-platform e-commerce mobile app built using **Flutter**.  
-The app allows users to browse and purchase fashion products with a clean and responsive user interface.  
+**Momma Fashion** is a **UI prototype** of a fashion store app built with **Flutter**.
+It focuses on screen design and navigation. All data is static and there is no backend.
 
 ---
 
-## Features
+## Screens
 
-- Browse products by category and search/filter products
-- User authentication (Sign up / Login)
-- Shopping cart and checkout functionality
-- Real-time backend integration using Firebase
-- Responsive UI with modern animations
-- Supports both Android and iOS
+- Onboarding, sign in, sign up and verification code
+- Home, search and product details
+- Cart, payment method, payment success and order rating
+- Favorites, orders, order details, profile and about
 
----
+## Not implemented
 
+- Authentication (the Login button opens the home screen without checking the fields)
+- Search, filtering and cart calculations
+- Data storage, networking and payments
 
+## Run
 
-
+```bash
+flutter pub get
+flutter run
+```
